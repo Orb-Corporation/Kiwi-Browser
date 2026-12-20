@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="en" data-theme="light" data-accent="kiwi" data-style="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>New Tab</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="private-banner" id="privateBanner" hidden>
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3 5 6v5c0 4.4 2.9 8.4 7 9.7 4.1-1.3 7-5.3 7-9.7V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.2 12.2l2 2 3.6-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span><strong>Private tab.</strong> History, cookies, and downloads from this tab are not saved.</span>
+  </div>
+
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <ellipse cx="12" cy="12" rx="5.8" ry="4.4" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(-18 12 12)"/>
+            <path d="M7.2 15.8 16.8 8.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <g fill="currentColor">
+              <circle cx="10.2" cy="11.8" r=".7"/><circle cx="12.2" cy="11.1" r=".7"/><circle cx="14.2" cy="10.4" r=".7"/>
+              <circle cx="11.2" cy="13.3" r=".7"/><circle cx="13.2" cy="12.6" r=".7"/>
+            </g>
+          </svg>
+        </span>
+        <div class="brand-text">
+          <span class="brand-name">New tab</span>
+          <span class="brand-sub" id="clockText"></span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span class="provider-pill" id="providerPill">Google</span>
+        <button class="ghost-btn" id="customizeBtn" type="button" title="Open settings">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="8" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+          Settings
+        </button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <form class="search-card" id="searchForm" autocomplete="off" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        <input id="searchInput" type="text" name="q" placeholder="Search the web or enter an address" aria-label="Search the web or enter an address" spellcheck="false" autocapitalize="off" autocomplete="off" autofocus>
+        <button class="search-go" type="submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+      <div class="search-meta"><span id="searchHint">Search with Google or enter an address.</span></div>
+    </section>
+
+    <section class="section" aria-labelledby="shortcutsTitle">
+      <div class="section-head">
+        <h2 id="shortcutsTitle">Shortcuts</h2>
+      </div>
+      <div class="tiles" id="shortcutTiles"></div>
+    </section>
+
+    <section class="section panel" aria-labelledby="recentTitle" id="recentSection" hidden>
+      <div class="section-head">
+        <h2 id="recentTitle">Recent</h2>
+      </div>
+      <div class="recent-list" id="recentList"></div>
+    </section>
+  </main>
+
+  <script src="newtab.js"></script>
+</body>
+</html>

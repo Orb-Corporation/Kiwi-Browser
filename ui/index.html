@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-accent="kiwi" data-density="comfortable">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiwi</title>
+  <link rel="stylesheet" href="chrome.css">
+</head>
+<body class="boot">
+  <div id="chrome">
+    <div class="rh rh-n" data-dir="North"></div>
+    <div class="rh rh-s" data-dir="South"></div>
+    <div class="rh rh-w" data-dir="West"></div>
+    <div class="rh rh-e" data-dir="East"></div>
+    <div class="rh rh-nw" data-dir="NorthWest"></div>
+    <div class="rh rh-ne" data-dir="NorthEast"></div>
+    <div class="rh rh-sw" data-dir="SouthWest"></div>
+    <div class="rh rh-se" data-dir="SouthEast"></div>
+
+    <div class="tabstrip" id="tabStrip">
+      <button id="brandBtn" class="brand-btn" type="button" title="Menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+          <defs><linearGradient id="kgBrand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--accent-bright)"/><stop offset="1" stop-color="var(--accent-deep)"/></linearGradient></defs>
+          <circle cx="12" cy="12" r="10.5" fill="url(#kgBrand)"/>
+          <ellipse cx="12" cy="12" rx="7" ry="5.5" fill="#f3f6ec" transform="rotate(-22 12 12)"/>
+          <ellipse cx="12" cy="12" rx="5" ry="3.8" fill="var(--accent-soft)" transform="rotate(-22 12 12)"/>
+          <path d="M7.5 15.8 16.5 8.2" stroke="#f3f6ec" stroke-width="1.1" stroke-linecap="round"/>
+          <g fill="#2a3018">
+            <circle cx="10" cy="11.4" r=".8"/><circle cx="12.4" cy="10.5" r=".8"/><circle cx="14.6" cy="9.7" r=".8"/>
+          </g>
+        </svg>
+      </button>
+
+      <div id="tabs" class="tabs" role="tablist" aria-label="Tabs"></div>
+      <div id="tabDropLine" class="tab-drop-line" hidden></div>
+
+      <button id="newTabBtn" class="strip-btn" type="button" title="New tab (Ctrl+T)" aria-label="New tab">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+
+      <div id="dragSpace" class="drag-space"></div>
+
+      <div class="win-controls">
+        <button id="winMin" class="win-btn" type="button" title="Minimize" aria-label="Minimize">
+          <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M1.5 6h9" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+        </button>
+        <button id="winMax" class="win-btn" type="button" title="Maximize" aria-label="Maximize">
+          <svg class="ico-max" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><rect x="1.8" y="1.8" width="8.4" height="8.4" rx=".8" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>
+          <svg class="ico-restore" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><rect x="1.5" y="3.4" width="7.1" height="7.1" rx=".8" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M3.6 3.2V2.6c0-.6.4-1 1-1h5c.6 0 1 .4 1 1v5c0 .6-.4 1-1 1h-.7" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+        </button>
+        <button id="winClose" class="win-btn win-close" type="button" title="Close" aria-label="Close">
+          <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="m2.2 2.2 7.6 7.6M9.8 2.2 2.2 9.8" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="toolbar" id="toolbar">
+      <div class="nav-group">
+        <button id="backBtn" class="icon-btn" type="button" title="Back (Alt+Left)" aria-label="Back">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M19 12H5.5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="fwdBtn" class="icon-btn" type="button" title="Forward (Alt+Right)" aria-label="Forward">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h13.5M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="reloadBtn" class="icon-btn" type="button" title="Reload (Ctrl+R)" aria-label="Reload">
+          <svg class="ico-reload" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M19.2 12a7.2 7.2 0 1 1-2.1-5.1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M19.4 4.6v4.3h-4.3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="ico-stop" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button id="homeBtn" class="icon-btn" type="button" title="Home (Alt+Home)" aria-label="Home">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 11.4 12 4.2l8 7.2M6.5 10.4v9h11v-9M10 19.4v-5h4v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <div class="omnibox" id="omniboxWrap">
+        <button class="site-icon" id="siteIcon" type="button" aria-label="Site info" title="Site info"></button>
+        <input id="omnibox" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Address and search bar" placeholder="Search or enter address">
+        <button id="zoomBadge" class="zoom-badge" type="button" title="Reset zoom to 100% (Ctrl+0)" hidden>100%</button>
+        <button id="starBtn" class="omni-btn" type="button" title="Bookmark this page (Ctrl+D)" aria-label="Bookmark this page">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="m12 3.8 2.5 5.2 5.7.76-4.2 3.96 1.06 5.68L12 16.7l-5.06 2.7L8 13.72 3.8 9.76l5.7-.76L12 3.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <div class="tool-group">
+        <button id="downloadsBtn" class="icon-btn badge-btn" type="button" title="Downloads (Ctrl+J)" aria-label="Downloads">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 4v10.5M7.8 10.6 12 14.8l4.2-4.2M5 18.8h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span id="dlBadge" class="badge" hidden></span>
+        </button>
+        <button id="bookmarksBtn" class="icon-btn" type="button" title="Bookmarks (Ctrl+Shift+O)" aria-label="Bookmarks">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M6.5 4h11a1 1 0 0 1 1 1v15l-6.5-4-6.5 4V5a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="menuBtn" class="icon-btn" type="button" title="Menu" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4.5 7h15M4.5 12h15M4.5 17h15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="bookmarksBar" class="bookmarksbar" hidden></div>
+
+    <div id="findBar" class="findbar" hidden>
+      <div class="find-inner">
+        <input id="findInput" type="text" spellcheck="false" autocomplete="off" placeholder="Find on page" aria-label="Find on page">
+        <button id="findCase" class="find-btn find-case" type="button" title="Match case" aria-label="Match case" aria-pressed="false">Aa</button>
+        <span id="findCount" class="find-count" aria-live="polite"></span>
+        <button id="findPrev" class="find-btn" type="button" title="Previous match (Shift+Enter)" aria-label="Previous match">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 14.5 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="findNext" class="find-btn" type="button" title="Next match (Enter)" aria-label="Next match">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9.5 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="findClose" class="find-btn" type="button" title="Close (Esc)" aria-label="Close find bar">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="overlayLayer"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="chrome.js"></script>
+  <script src="chrome-omni.js"></script>
+  <script src="chrome-overlays.js"></script>
+  <script src="chrome-panels.js"></script>
+  <script src="chrome-settings.js"></script>
+  <script src="chrome-settings-data.js"></script>
+</body>
+</html>
