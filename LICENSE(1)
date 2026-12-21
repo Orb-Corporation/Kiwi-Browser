@@ -1,0 +1,102 @@
+KIWI SOURCE-AVAILABLE LICENSE
+Version 1.0
+Copyright (c) 2026 Kiwi Browser contributors
+
+IMPORTANT
+This is a custom, source-available license, not an OSI-approved open-source
+license. It is a draft intended for review by a qualified lawyer before
+commercial or public distribution. It does not override third-party
+component licenses.
+
+1. DEFINITIONS
+
+"Software" means the source code, object code, documentation, and other
+materials in this repository that are owned by the Kiwi Browser copyright
+holders and expressly made available under this License.
+
+"Original Project" means Kiwi Browser and its official source repository.
+
+"Attribution" means a clear, reasonably prominent credit identifying
+"Kiwi Browser" as the source, including a link to the Original Project's
+repository, and retaining applicable copyright and license notices.
+
+"Fork" means a modified or unmodified redistribution of the Software or a
+work based on a substantial portion of it.
+
+2. PERMISSION
+
+Subject to the conditions in this License, the copyright holders grant you
+a worldwide, non-exclusive, royalty-free, revocable license to use, study,
+reproduce, modify, and redistribute the Software, including for commercial
+purposes.
+
+3. CONDITIONS
+
+You must:
+
+a. Preserve all existing copyright, license, and attribution notices.
+
+b. Include a copy of this License with every redistribution of the Software
+   or a substantial portion of it.
+
+c. Provide Attribution in the product's credits, about page, documentation,
+   or another location reasonably visible to users.
+
+d. Clearly identify your modifications and avoid suggesting that your
+   modified product is the official Kiwi Browser.
+
+e. Use a distinct product name, logo, visual identity, and product
+   presentation. You may not redistribute the Software as a merely
+   rebranded, substantially identical copy of Kiwi Browser.
+
+f. Not use the Kiwi Browser name, logo, trademarks, or other brand assets
+   to imply sponsorship, endorsement, or official status without prior
+   written permission.
+
+4. INDEPENDENT AND MEANINGFUL MODIFICATION
+
+A redistribution based on the Software must constitute a genuinely
+independent product, with meaningful changes to its functionality,
+architecture, user experience, or overall product design. Cosmetic changes,
+renaming, changing icons, or superficial UI adjustments alone do not
+satisfy this condition.
+
+There is no fixed percentage test under this License. The extent of
+meaningful modification must be assessed in context; no particular
+percentage of changed code automatically establishes compliance.
+
+5. THIRD-PARTY MATERIAL
+
+This License applies only to material for which the Kiwi Browser copyright
+holders have the right to grant these permissions. Third-party components,
+libraries, trademarks, and assets remain subject to their own licenses and
+notices. If another license conflicts with this License, the applicable
+third-party license governs that component.
+
+6. NO TRADEMARK LICENSE
+
+Nothing in this License grants permission to use the Kiwi Browser name,
+logo, or other trademarks except for factual attribution as described
+above.
+
+7. TERMINATION
+
+The permissions granted by this License terminate automatically if you
+materially violate its conditions. They may be reinstated if the violation
+is cured within 30 days after you become aware of it, unless the copyright
+holders notify you otherwise.
+
+8. DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED
+BY APPLICABLE LAW, THE COPYRIGHT HOLDERS SHALL NOT BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+9. CONTACT
+
+For permissions beyond this License, contact the Kiwi Browser maintainers
+through the official project repository.
+
+END OF LICENSE
